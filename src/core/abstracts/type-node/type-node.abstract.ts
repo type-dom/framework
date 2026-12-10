@@ -1,16 +1,17 @@
-import { AnyFn } from '@type-dom/utils';
+import { type AnyFn } from '@type-dom/utils';
 // import { logInstantiation, logMethod, logProperty } from '@type-dom/decorators';
 // import { logger } from '@type-dom/decorators';
-import { isRef, MaybeRef, watch } from '../../../reactivity';
+import { isRef, type MaybeRef } from '../../../reactivity/ref';
+import { watch } from '../../../reactivity/watch';
 // import { IJsonData } from '../../../interface';
 import type { Attributes } from '../../../dom/modules/attribute';
-import { RawStyle } from '../../../dom/modules/style/style.interface';
-import { AppConfig, AppContext } from '../../../dom/components/app/app.interface';
+import type { RawStyle } from '../../../dom/modules/style/style.interface';
+import type { AppConfig, AppContext } from '../../../dom/components/app/app.interface';
 import { emptyAppContext } from '../../../dom/components/app/createAppContext';
 import { nextTick } from '../../../core/scheduler';
 import { renderAnchor } from '../../renderer/anchor';
 import { unmount } from '../../renderer/unmount';
-import {
+import type {
   ElementNamespace,
   RawDom,
   RealDom,
@@ -20,19 +21,19 @@ import {
 import { findDown } from '../../helpers/findDown';
 import { initParams } from '../../helpers/initParams';
 // import { transformSlot } from '../../transforms/transformSlot';
-import { emit, EmitsOptions, ObjectEmitsOptions } from '../../componentEmits';
-import { Data } from '../../component';
+import { emit, type EmitsOptions, type ObjectEmitsOptions } from '../../componentEmits';
+import { type Data } from '../../component';
 import { LifecycleHooks, NodeName } from '../../enums';
-import { NormalizedPropsOptions } from '../../componentProps';
-import { Slots } from '../../componentSlots';
-import { IEvent } from '../../event-emitter/event-emitter.interface';
+import { type NormalizedPropsOptions } from '../../componentProps';
+import { type Slots } from '../../componentSlots';
+import type { IEvent } from '../../event-emitter/event-emitter.interface';
 import { addEmits } from '../../event-emitter/event-emitter';
 // import { TypeElement } from '../type-element/type-element.abstract';
-import {
+import type {
   TransitionElement,
   TransitionHooks,
 } from '../type-transition/type-transition.interface';
-import {
+import type {
   IAttr,
   // IMethods,
   ISettings,

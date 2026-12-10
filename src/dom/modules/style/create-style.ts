@@ -25,7 +25,7 @@ import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
 import { getCurrentInstance } from '../../../core/component';
 import { onMounted } from '../../../core/apiLifecycle';
 import { setAttrProp } from '../attribute';
-import { CSSProperties } from './style.interface';
+import type { CSSProperties } from './style.interface';
 
 const styleElement = createStyleElement();
 

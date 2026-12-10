@@ -50,7 +50,7 @@
 // import { LifecycleHooks } from '../enums'
 
 import { TypeFragment } from '../../../core/abstracts/type-fragment/type-fragment.abstract';
-import {
+import type {
   IKeepAlive,
   KeepAliveProps,
 } from './keep-alive.interface';

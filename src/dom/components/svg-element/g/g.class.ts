@@ -1,6 +1,6 @@
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
-import { ISvgG } from './g.interface';
+import { type ISvgG } from './g.interface';
 
 export class SvgG extends TypeSvg implements ISvgG {
   nodeName: 'g';

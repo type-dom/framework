@@ -5,8 +5,8 @@
  * @extends ITypeElement 继承自 ITypeElement 接口，获取其类型元素的基本属性和方法。
  */
 import type { ITypeElement } from '../../../core/abstracts/type-element/type-element.interface';
-import { IAttr, TypeProps } from '../../../core/abstracts/type-node/type-node.interface';
-import { MaybeRef } from '../../../reactivity/ref';
+import type { IAttr, TypeProps } from '../../../core/abstracts/type-node/type-node.interface';
+import type { MaybeRef } from '../../../reactivity/ref';
 
 export interface IXElement extends ITypeElement {
   className: 'XElement'; // 定义元素的类名为 'XElement'。

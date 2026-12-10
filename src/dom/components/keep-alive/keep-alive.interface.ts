@@ -1,4 +1,4 @@
-import { ITypeFragment, FragmentProps } from '../../../core/abstracts/type-fragment/type-fragment.interface';
+import type { ITypeFragment, FragmentProps } from '../../../core/abstracts/type-fragment/type-fragment.interface';
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
 
 export interface IKeepAlive extends ITypeFragment {

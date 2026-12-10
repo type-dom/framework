@@ -3,12 +3,12 @@ import { Computed, Signal } from '@type-dom/signals';
 import { castArray as ensureArray } from 'lodash-es';
 import { isRef, toRaw } from './reactivity';
 import type { IJsonData, IJsonDataProp } from './interface';
-import { TypeNode } from './core/abstracts/type-node/type-node.abstract';
+import type { TypeNode } from './core/abstracts/type-node/type-node.abstract';
 import type { ISlotItem, IChild, ITypeNode } from './core/abstracts/type-node/type-node.interface';
 import type { ITextNode } from './dom/components/text-node/text-node.interface';
 import type { ITypeElement } from './core/abstracts/type-element/type-element.interface';
-import { TypeHtml } from './core/abstracts/type-html/type-html.abstract';
-import { TypeSvg } from './core/abstracts/type-svg/type-svg.abstract';
+import type { TypeHtml } from './core/abstracts/type-html/type-html.abstract';
+import type { TypeSvg } from './core/abstracts/type-svg/type-svg.abstract';
 
 /**
  * 保存数据时使用。
@@ -27,8 +27,8 @@ export function toJSON(element: TypeHtml | TypeSvg): ITypeElement {
     settings: element?.settings,
     // items, page ----> 不起作用
     childNodes: element.childNodes.map((child) => {
-      if (child instanceof TypeHtml || child instanceof TypeSvg) {
-        return toJSON(child);
+      if (Array.isArray(child.childNodes)) {
+        return toJSON(child as TypeHtml | TypeSvg);
       } else {
         return {
           props: {

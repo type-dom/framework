@@ -1,6 +1,6 @@
 import { unref } from '../../../../reactivity/ref';
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeHead, HeadProps } from './head.interface';
+import type { ITypeHead, HeadProps } from './head.interface';
 
 export abstract class TypeHead<Props extends HeadProps = HeadProps> extends TypeHtml<Props> implements ITypeHead {
   dom: HTMLHeadingElement;

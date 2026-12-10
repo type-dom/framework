@@ -1,8 +1,8 @@
-import { MaybeRef, unref } from '../../reactivity';
-import { Teleport } from '../../dom/components/teleport/teleport.class';
-import { TypeFragment } from '../abstracts/type-fragment/type-fragment.abstract';
+import { type MaybeRef, unref } from '../../reactivity';
+import type { Teleport } from '../../dom/components/teleport/teleport.class';
+import type { TypeFragment } from '../abstracts/type-fragment/type-fragment.abstract';
 import { renderAnchor } from './anchor';
-import { RendererElement } from './renderer';
+import { type RendererElement } from './renderer';
 import { renderTeleport } from './renderTeleport';
 import { removeBetween } from './removeBetween';
 

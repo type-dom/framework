@@ -1,4 +1,4 @@
-import { ITypeLI } from '../../../../core';
+import { type ITypeLI } from '../../../../core';
 
 export interface ILI extends ITypeLI {
   className: 'LI';

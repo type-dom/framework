@@ -1,5 +1,5 @@
 import { TypeData } from '../../../../core/abstracts/type-html/data/data.abstract';
-import { DataProps } from '../../../../core/abstracts/type-html/data/data.interface';
+import type { DataProps } from '../../../../core/abstracts/type-html/data/data.interface';
 import type { IData } from './data.interface';
 
 export class Data extends TypeData implements IData {

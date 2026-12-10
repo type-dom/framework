@@ -1,5 +1,5 @@
 import { TypeTemplate } from '../../../../core/abstracts/type-html/template/template.abstract';
-import { TemplateProps } from '../../../../core/abstracts/type-html/template/template.interface';
+import type { TemplateProps } from '../../../../core/abstracts/type-html/template/template.interface';
 import type { ITemplate } from './template.interface';
 
 export class Template extends TypeTemplate implements ITemplate {

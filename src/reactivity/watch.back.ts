@@ -1,7 +1,7 @@
 import { isEqual, isFunction, isObject } from 'lodash-es';
-import { AnyFn } from '@type-dom/utils';
+import type { AnyFn } from '@type-dom/utils';
 import { effect, effectScope, endBatch, startBatch } from '@type-dom/signals';
-import { Ref, isRef } from './ref.js';
+import { type Ref, isRef } from './ref.js';
 import { toRaw } from './reactive.js';
 
 export type OnCleanup = (cleanupFn: () => void) => void

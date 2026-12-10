@@ -1,5 +1,5 @@
 import { TypeHtml } from '../../type-html.abstract';
-import { ITypeTableDataCell, TableDataCellProps } from './data-cell.interface';
+import type { ITypeTableDataCell, TableDataCellProps } from './data-cell.interface';
 
 export abstract class TypeTableDataCell<Props extends TableDataCellProps = TableDataCellProps> extends TypeHtml<Props> implements ITypeTableDataCell {
   dom: HTMLTableCellElement;

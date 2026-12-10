@@ -1,5 +1,5 @@
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 import type { ISvgCircle } from './circle.interface';
 
 export class SvgCircle extends TypeSvg implements ISvgCircle {

@@ -3,10 +3,10 @@
  * 这个类提供了HTML元素的基本结构和行为的抽象。
  * 将组件和dom的具体类型进行了关联；
  */
-import { HTMLAttributes, addAttrObj, setAttrObj } from '../../../dom/modules/attribute';
+import { type HTMLAttributes, addAttrObj, setAttrObj } from '../../../dom/modules/attribute';
 import { addStyleObj, setStyleObj } from '../../../dom/modules/style/style';
-import { StyleValue } from '../../../dom/modules/style/style.interface';
-import { ToMaybeRefs } from '../../../reactivity';
+import { type StyleValue } from '../../../dom/modules/style/style.interface';
+import { type ToMaybeRefs } from '../../../reactivity';
 import { TypeElement } from '../type-element/type-element.abstract';
 import type { ITypeHtml, HtmlProps } from './type-html.interface';
 

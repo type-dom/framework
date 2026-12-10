@@ -1,7 +1,7 @@
 import { toRaw } from '../../reactivity';
 import { TypeElement } from '../abstracts/type-element/type-element.abstract';
 import { processIfFalse, processIfTrue } from '../transforms/vIf';
-import { RendererElement } from '../renderer/renderer';
+import { type RendererElement } from '../renderer/renderer';
 
 /**
  * 递归渲染元素本身及所有后代元素

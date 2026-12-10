@@ -1,5 +1,5 @@
 import { TypePicture } from '../../../../core/abstracts/type-html/picture/picture.abstract';
-import { PictureProps } from '../../../../core/abstracts/type-html/picture/picture.interface';
+import type { PictureProps } from '../../../../core/abstracts/type-html/picture/picture.interface';
 import type { IPicture } from './picture.interface';
 
 export class Picture extends TypePicture implements IPicture {

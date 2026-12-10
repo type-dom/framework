@@ -1,6 +1,6 @@
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
-import { ISvgClipPath } from './clip-path.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import { type ISvgClipPath } from './clip-path.interface';
 
 // todo 有文字内容的
 export class SvgClipPath extends TypeSvg implements ISvgClipPath {

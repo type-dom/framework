@@ -1,4 +1,4 @@
-import { IStack } from './stack.interface';
+import { type IStack } from './stack.interface';
 
 export class Stack<T> implements IStack<T> {
   private items: T[] = [];

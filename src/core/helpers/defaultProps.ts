@@ -9,9 +9,9 @@ import { isArray } from 'lodash-es';
 import { unref } from '../../reactivity';
 import { addStyleObj } from '../../dom/modules/style/style';
 import { addAttrObj } from '../../dom/modules/attribute/attribute';
-import { TypeProps } from '../abstracts/type-node/type-node.interface';
+import type { TypeProps } from '../abstracts/type-node/type-node.interface';
 import { TypeNode } from '../abstracts';
-import { Attributes } from '../../dom';
+import type { Attributes } from '../../dom';
 
 export function defaultProps<Props extends TypeProps>(node: TypeNode<Props>, defaults = {} as Props) {
   try {

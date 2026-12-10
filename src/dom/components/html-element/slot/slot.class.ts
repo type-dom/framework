@@ -1,5 +1,5 @@
 import { TypeSlot } from '../../../../core/abstracts/type-html/slot/slot.abstract';
-import { SlotProps } from '../../../../core/abstracts/type-html/slot/slot.interface';
+import type { SlotProps } from '../../../../core/abstracts/type-html/slot/slot.interface';
 import type { ISlot } from './slot.interface';
 
 export class Slot extends TypeSlot implements ISlot {

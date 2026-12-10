@@ -95,12 +95,12 @@ import {
 // import { markAsyncBoundary } from './helpers/useId'
 // import { isAsyncWrapper } from './apiAsyncComponent'
 // import type { RendererElement } from './renderer'
-
-import { TypeNode } from './abstracts/type-node/type-node.abstract';
-import { TypeElement } from './abstracts/type-element/type-element.abstract';
-import { warn } from './warning';
 import { makeMap } from '@type-dom/utils';
-import { AppConfig } from '../dom/components/app/app.interface';
+
+import { type AppConfig } from '../dom/components/app/app.interface';
+import type { TypeNode } from './abstracts/type-node/type-node.abstract';
+import type { TypeElement } from './abstracts/type-element/type-element.abstract';
+import { warn } from './warning';
 
 export type Data = Record<string, unknown>
 

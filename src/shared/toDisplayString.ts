@@ -11,7 +11,7 @@ import {
   isSymbol,
   objectToString,
 } from '@type-dom/utils'
-import { isRef } from '../reactivity';
+import { isRef } from '../reactivity/ref';
 
 // can't use isRef here since @vue/shared has no deps
 // const isRef = (val: any): val is { value: unknown } => {

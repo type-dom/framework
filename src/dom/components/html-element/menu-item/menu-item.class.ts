@@ -1,5 +1,5 @@
 import { TypeMenuItem } from '../../../../core/abstracts/type-html/menu-item/menu-item.abstract';
-import { MenuItemProps } from '../../../../core/abstracts/type-html/menu-item/menu-item.interface';
+import type { MenuItemProps } from '../../../../core/abstracts/type-html/menu-item/menu-item.interface';
 import type { IMenuItem } from './menu-item.interface';
 
 /**

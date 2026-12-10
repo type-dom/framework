@@ -1,12 +1,11 @@
 import { isArray, isFunction, } from '@type-dom/utils';
 import { watch } from '../../reactivity/watch';
 import { isRef } from '../../reactivity/ref';
-import { Attributes } from '../../dom/modules/attribute/attribute.interface';
-import { Teleport } from '../../dom/components/teleport/teleport.class';
+import type { Attributes } from '../../dom/modules/attribute/attribute.interface';
+import type { Teleport } from '../../dom/components/teleport/teleport.class';
 import { CommentNode } from '../../dom/components/comment-node/comment-node.class';
-import { ISlotItem, TypeProps } from '../abstracts/type-node/type-node.interface';
-import { TypeNode } from '../abstracts/type-node/type-node.abstract';
-import { TypeElement } from '../abstracts/type-element/type-element.abstract';
+import type { ISlotItem, TypeProps } from '../abstracts/type-node/type-node.interface';
+import type { TypeElement } from '../abstracts/type-element/type-element.abstract';
 import { renderAnchor } from '../renderer/anchor';
 import { renderTeleport } from '../renderer/renderTeleport';
 
@@ -65,10 +64,12 @@ export function transformSlot<
       // console.error('transformSlot watch . slot is ', slot); // TdCountDown repeat loop .
       if (isArray(oldSlot)) {
         for (const item of oldSlot) {
-          if (item instanceof TypeNode) item?.unmount();
+          // duck-typing replaces `item instanceof TypeNode` to avoid
+          // a value import of TypeNode (would create a circular dep).
+          if (item && typeof (item as any).unmount === 'function') (item as any).unmount();
         }
-      } else if (oldSlot instanceof TypeNode) {
-        oldSlot.unmount();
+      } else if (oldSlot && typeof (oldSlot as any).unmount === 'function') {
+        (oldSlot as any).unmount();
       }
       // const container = getNodeContainer(element);
       // console.warn('container is ', container);

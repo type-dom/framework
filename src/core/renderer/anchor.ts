@@ -1,11 +1,11 @@
 import { isDescendant } from '@type-dom/utils';
-import { Teleport } from '../../dom/components/teleport/teleport.class';
+import type { Teleport } from '../../dom/components/teleport/teleport.class';
 import { nextTick } from '../scheduler';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 import { getTarget } from '../helpers/getNodeContainer';
 import { hasVIf } from '../transforms/vIf';
 import { onMounted } from '../apiLifecycle';
-import { RendererElement } from './renderer';
+import type { RendererElement } from './renderer';
 
 /**
  * 创建一个锚点元素，在开发环境下创建注释节点，生产环境下创建空文本节点

@@ -3,9 +3,8 @@
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 // import { flushPostFlushCbs, flushPreFlushCbs } from '../scheduler';
 // import { unmount } from './unmount';
-import { TypeFragment } from '../abstracts';
 import { renderFragment } from './renderFragment';
-import { RendererElement } from './renderer';
+import { type RendererElement } from './renderer';
 
 /**
  * mount/vIf true 时调用
@@ -30,8 +29,8 @@ export const renderElement = (node: TypeNode, container: RendererElement, show =
     }
   } else {
     if (node.dom) {
-      if (node instanceof TypeFragment) {
-        renderFragment(node, container, false);
+      if (node.dom instanceof DocumentFragment) {
+        renderFragment(node as any, container, false);
       } else {
         node.dom.remove();
       }

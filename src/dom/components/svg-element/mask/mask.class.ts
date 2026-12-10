@@ -2,7 +2,7 @@
  * `SvgMask` 类定义了SVG定义元素的封装，用于创建和管理SVG定义（如渐变、过滤器等）。
  * 它继承自 `TypeSvg` 类，实现了 `ISvgMask` 接口。
  */
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
 import type { ISvgMask } from './mask.interface';
 

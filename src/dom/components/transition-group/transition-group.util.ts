@@ -1,5 +1,5 @@
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
-import { ElementWithTransition, vtcKey } from '../transition/transition.interface';
+import { type ElementWithTransition, vtcKey } from '../transition/transition.interface';
 import { getTransitionInfo } from '../transition/util';
 
 export const positionMap = new WeakMap<TypeNode, DOMRect>();

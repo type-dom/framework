@@ -1,5 +1,5 @@
 import { TypeRp } from '../../../../core/abstracts/type-html/rp/rp.abstract';
-import { RpProps } from '../../../../core/abstracts/type-html/rp/rp.interface';
+import type { RpProps } from '../../../../core/abstracts/type-html/rp/rp.interface';
 import type { IRp } from './rp.interface';
 
 export class Rp extends TypeRp implements IRp {

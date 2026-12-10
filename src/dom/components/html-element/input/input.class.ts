@@ -1,6 +1,6 @@
 import { TypeInput } from '../../../../core/abstracts/type-html/input/input.abstract';
-import { InputProps } from '../../../../core/abstracts/type-html/input/input.interface';
-import { InputHTMLAttributes, setAttrProp } from '../../../modules/attribute';
+import type { InputProps } from '../../../../core/abstracts/type-html/input/input.interface';
+import { type InputHTMLAttributes, setAttrProp } from '../../../modules/attribute';
 import type { IInput } from './input.interface';
 
 export class Input extends TypeInput implements IInput {

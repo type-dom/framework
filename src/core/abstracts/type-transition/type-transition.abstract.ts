@@ -17,7 +17,7 @@ import {
   useTransitionState,
   getTransitionRawChildren,
 } from './type-transition.use';
-import {
+import type {
   ITypeTransition,
   TransitionElement,
   TypeTransitionProps,

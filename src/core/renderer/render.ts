@@ -2,7 +2,7 @@ import { flushPostFlushCbs, flushPreFlushCbs } from '../scheduler';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 import { unmount } from './unmount';
 // import { patch } from './patch';
-import { RendererNode } from './renderer';
+import { type RendererNode } from './renderer';
 
 /**
  *

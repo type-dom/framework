@@ -1,7 +1,7 @@
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
 import { addAttrObj, setAttrObj } from '../../../modules/attribute';
-import { ISvgRect } from './rect.interface';
+import { type ISvgRect } from './rect.interface';
 
 export class SvgRect extends TypeSvg implements ISvgRect {
   nodeName: 'rect';

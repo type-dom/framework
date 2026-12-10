@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeDel, DelProps } from './del.interface';
+import type { ITypeDel, DelProps } from './del.interface';
 
 export abstract class TypeDel<Props extends DelProps = DelProps> extends TypeHtml<Props> implements ITypeDel {
   dom: HTMLModElement;

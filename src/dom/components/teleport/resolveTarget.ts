@@ -1,8 +1,8 @@
 import { isString } from '@type-dom/utils';
 import { warn } from '../../../core/warning';
-import { RawDom } from '../../../core/renderer/renderer';
+import type { RawDom } from '../../../core/renderer/renderer';
 import { unref } from '../../../reactivity/ref';
-import { TeleportProps } from './teleport.interface';
+import type { TeleportProps } from './teleport.interface';
 import { Teleport } from './teleport.class';
 
 const isTeleportDisabled = (props: TeleportProps): boolean =>

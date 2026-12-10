@@ -7,10 +7,10 @@ import {
   isBoolean,
   isUndefined,
   isObject,
-  IPrimitive,
+  type IPrimitive,
 } from '@type-dom/utils';
 import { effect, computed, Computed } from '@type-dom/signals';
-import { isRef, isSignal, isComputed, unref, MaybeRef, Ref, } from '../../../reactivity/ref';
+import { isRef, isSignal, isComputed, unref, type MaybeRef, type Ref, } from '../../../reactivity/ref';
 import { toRaw } from '../../../reactivity/reactive';
 
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';

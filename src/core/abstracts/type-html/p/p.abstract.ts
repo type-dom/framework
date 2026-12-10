@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeP, PProps } from './p.interface';
+import type { ITypeP, PProps } from './p.interface';
 
 export abstract class TypeP<Props extends PProps = PProps>
   extends TypeHtml<Props> implements ITypeP {

@@ -1,17 +1,17 @@
 import { Dayjs } from 'dayjs';
-import { AnyFn, IPrimitive } from '@type-dom/utils';
-import { MaybeRef, Ref } from '../../../reactivity';
+import type { AnyFn, IPrimitive } from '@type-dom/utils';
+import type { MaybeRef, Ref } from '../../../reactivity';
 import { type IJsonDataProp } from '../../../interface';
-import { StyleValue } from '../../../dom/modules/style/style.interface';
-import { Attributes, ClassValue } from '../../../dom/modules/attribute/attribute.interface';
+import type { StyleValue } from '../../../dom/modules/style/style.interface';
+import type { Attributes, ClassValue } from '../../../dom/modules/attribute/attribute.interface';
 // import { TypeElement } from '../type-element/type-element.abstract';
 // import { IEmits } from '../../event-emitter/event-emitter.interface';
-import { AppContext } from '../../../dom/components/app/app.interface';
+import type { AppContext } from '../../../dom/components/app/app.interface';
 import { NodeName } from '../../enums';
-import { RealDom } from '../../renderer/renderer';
-import { EmitsOptions } from '../../componentEmits';
+import type { RealDom } from '../../renderer/renderer';
+import type { EmitsOptions } from '../../componentEmits';
 // import type { AppContext } from '../apiCreateApp';
-import { TransitionElement, TransitionHooks } from '../type-transition/type-transition.interface';
+import type { TransitionElement, TransitionHooks } from '../type-transition/type-transition.interface';
 import { TypeNode } from './type-node.abstract';
 
 export interface IAttr {

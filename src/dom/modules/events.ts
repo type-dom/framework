@@ -1,4 +1,4 @@
-import { AnyFn, hyphenate, isArray } from '@type-dom/utils'
+import { type AnyFn, hyphenate, isArray } from '@type-dom/utils'
 // import { warn } from '../../core';
 import { TypeNode } from '../../core/abstracts/type-node/type-node.abstract';
 import { callWithAsyncErrorHandling, ErrorCodes } from '../../core/errorHandling';

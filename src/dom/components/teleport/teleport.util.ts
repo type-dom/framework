@@ -45,7 +45,7 @@
 //   }
 // }
 
-import { RendererElement } from '../../../core/renderer/renderer';
+import { type RendererElement } from '../../../core/renderer/renderer';
 
 export const TeleportEndKey: unique symbol = Symbol('_vte')
 

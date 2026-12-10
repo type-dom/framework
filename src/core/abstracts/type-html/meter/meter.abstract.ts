@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeMeter, MeterProps } from './meter.interface';
+import type { ITypeMeter, MeterProps } from './meter.interface';
 
 export abstract class TypeMeter<Props extends MeterProps = MeterProps>
   extends TypeHtml<Props> implements ITypeMeter {

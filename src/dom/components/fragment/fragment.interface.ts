@@ -1,4 +1,4 @@
-import { ITypeFragment } from '../../../core/abstracts/type-fragment/type-fragment.interface';
+import { type ITypeFragment } from '../../../core/abstracts/type-fragment/type-fragment.interface';
 
 export interface IFragment extends ITypeFragment {
   className: string;

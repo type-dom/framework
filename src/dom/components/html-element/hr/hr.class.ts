@@ -1,5 +1,5 @@
 import { TypeHr } from '../../../../core/abstracts/type-html/hr/hr.abstract';
-import { HrProps } from '../../../../core/abstracts/type-html/hr/hr.interface';
+import type { HrProps } from '../../../../core/abstracts/type-html/hr/hr.interface';
 import type { IHr } from './hr.interface';
 
 export class Hr extends TypeHr implements IHr {

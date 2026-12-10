@@ -1,13 +1,30 @@
-node_modules
-package-lock.json
-yarn.lock
-.type-coverage
-.DS_Store
-eslint_log.eslint_log
-.idea
-dist
-/lib
-js
-coverage-ts
-*.log
+# 忽略 Vite 和 Vitest 缓存目录
+.vite
+.vitest
 
+# 覆盖率报告
+coverage/
+
+# 构建输出
+dist/
+
+# 日志文件
+*.log
+eslint_log.log
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Node modules
+node_modules/
+
+# 临时文件
+*.tmp
+*.temp

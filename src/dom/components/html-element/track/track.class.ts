@@ -1,5 +1,5 @@
 import { TypeTrack } from '../../../../core/abstracts/type-html/track/track.abstract';
-import { TrackProps } from '../../../../core/abstracts/type-html/track/track.interface';
+import type { TrackProps } from '../../../../core/abstracts/type-html/track/track.interface';
 import type { ITrack } from './track.interface';
 
 export class Track extends TypeTrack implements ITrack {

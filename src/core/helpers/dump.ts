@@ -1,5 +1,5 @@
 import { camelToDash, encodeToXmlString } from '@type-dom/utils';
-import { CSSProperties } from '../../dom/modules/style/style.interface';
+import type { CSSProperties } from '../../dom/modules/style/style.interface';
 import { NodeName } from '../enums';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 

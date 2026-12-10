@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeMap, MapProps } from './map.interface';
+import type { ITypeMap, MapProps } from './map.interface';
 
 export abstract class TypeMap<Props extends MapProps = MapProps> extends TypeHtml<Props> implements ITypeMap {
   dom: HTMLMapElement;

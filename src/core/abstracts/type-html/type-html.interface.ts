@@ -4,10 +4,10 @@
  *
  * @extends ITypeElement 继承自ITypeElement接口，扩展html特定的属性和方法。
  */
-import { TypeProps, ITypeNode } from '../type-node/type-node.interface';
-import { ITypeElement } from '../type-element/type-element.interface';
-import { HTMLAttributes } from '../../../dom';
-import { MaybeRef, ToMaybeRefs } from '../../../reactivity';
+import type { TypeProps, ITypeNode } from '../type-node/type-node.interface';
+import type { ITypeElement } from '../type-element/type-element.interface';
+import type { HTMLAttributes } from '../../../dom';
+import type { MaybeRef, ToMaybeRefs } from '../../../reactivity';
 
 export interface ITypeHtml extends ITypeElement {
   props: HtmlProps;

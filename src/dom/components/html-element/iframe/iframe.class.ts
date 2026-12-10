@@ -1,5 +1,5 @@
 import { TypeIFrame } from '../../../../core/abstracts/type-html/iframe/iframe.abstract';
-import { IFrameProps } from '../../../../core/abstracts/type-html/iframe/iframe.interface';
+import type { IFrameProps } from '../../../../core/abstracts/type-html/iframe/iframe.interface';
 import type { IIFrame } from './iframe.interface';
 
 export class IFrame extends TypeIFrame implements IIFrame {

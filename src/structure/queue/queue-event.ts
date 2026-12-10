@@ -1,4 +1,4 @@
-import { EventsMap } from './queue.interface';
+import { type EventsMap } from './queue.interface';
 
 /**
  * Since CustomEvent is only supported in nodejs since version 19,

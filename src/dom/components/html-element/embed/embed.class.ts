@@ -1,5 +1,5 @@
 import { TypeEmbed } from '../../../../core/abstracts/type-html/embed/embed.abstract';
-import { EmbedProps } from '../../../../core/abstracts/type-html/embed/embed.interface';
+import type { EmbedProps } from '../../../../core/abstracts/type-html/embed/embed.interface';
 import type { IEmbed } from './embed.interface';
 
 export class Embed extends TypeEmbed implements IEmbed {

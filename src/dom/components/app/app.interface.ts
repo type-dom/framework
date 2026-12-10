@@ -1,6 +1,6 @@
-import { AnyFn } from '@type-dom/utils';
-import { InjectionKey } from '../../../core/apiInject';
-import {
+import { type AnyFn } from '@type-dom/utils';
+import type { InjectionKey } from '../../../core/apiInject';
+import type {
   FragmentProps,
   ITypeFragment,
 } from '../../../core/abstracts/type-fragment/type-fragment.interface';
@@ -15,7 +15,7 @@ import type {
 } from '../../../core/componentOptions';
 import type { NormalizedPropsOptions } from '../../../core/componentProps';
 import type { ObjectEmitsOptions } from '../../../core/componentEmits';
-import { App } from './app.class';
+import type { App } from './app.class';
 
 export type OptionMergeFunction = (to: unknown, from: unknown) => any
 

@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeOL, OLProps } from './ol.interface';
+import type { ITypeOL, OLProps } from './ol.interface';
 
 /**
  * 有序列表，ordered list

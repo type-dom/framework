@@ -1,5 +1,5 @@
 import { TypeHtml } from '../../type-html.abstract';
-import { ITypeDD, DDProps } from './dd.interface';
+import type { ITypeDD, DDProps } from './dd.interface';
 
 /**
  * 定义描述（definition description）

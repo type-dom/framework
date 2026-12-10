@@ -1,5 +1,5 @@
 import { TypeRt } from '../../../../core/abstracts/type-html/rt/rt.abstract';
-import { RtProps } from '../../../../core/abstracts/type-html/rt/rt.interface';
+import type { RtProps } from '../../../../core/abstracts/type-html/rt/rt.interface';
 import type { IRt } from './rt.interface';
 
 export class Rt extends TypeRt implements IRt {

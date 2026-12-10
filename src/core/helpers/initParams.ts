@@ -1,9 +1,9 @@
 import {
   // addAttrClass,
   // addAttrName,
-  Attributes,
+  type Attributes,
 } from '../../dom/modules/attribute';
-import { TypeProps } from '../abstracts/type-node/type-node.interface';
+import type { TypeProps } from '../abstracts/type-node/type-node.interface';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 import { assignProps } from './assignProps';
 export function initParams<Props extends TypeProps = TypeProps, A extends Attributes = Attributes>(element: TypeNode<Props, A>, params = {} as Props): Props {

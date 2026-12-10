@@ -1,5 +1,5 @@
 import { TypeTableHead } from '../../../../../core/abstracts/type-html/table/head/head.abstract';
-import { TableHeadProps } from '../../../../../core/abstracts/type-html/table/head/head.interface';
+import type { TableHeadProps } from '../../../../../core/abstracts/type-html/table/head/head.interface';
 import type { ITableHead } from './head.interface';
 
 // 表格页眉

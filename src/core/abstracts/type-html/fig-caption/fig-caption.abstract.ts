@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeFigCaption, FigCaptionProps } from './fig-caption.interface';
+import type { ITypeFigCaption, FigCaptionProps } from './fig-caption.interface';
 
 export abstract class TypeFigCaption<Props extends FigCaptionProps = FigCaptionProps> extends TypeHtml<Props> implements ITypeFigCaption {
   dom: HTMLElement;

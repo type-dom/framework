@@ -20,20 +20,20 @@ import {
 //   isString,
 // } from '@vue/shared'
 import {
-  AnyFn,
+  type AnyFn,
   extend,
   isArray,
   isFunction,
   isObject,
   // isPromise,
   isString,
-  LooseRequired,
+  type LooseRequired,
   NOOP,
   // Prettify,
 } from '@type-dom/utils';
 // import { type Ref, getCurrentScope, isRef, traverse } from '@vue/reactivity'
 import { Computed } from '@type-dom/signals';
-import { isRef, Ref, WatchCallback, WatchOptions } from '../reactivity';
+import { isRef, type Ref, type WatchCallback, type WatchOptions } from '../reactivity';
 // import { computed } from './apiComputed'
 // import {
 //   type WatchCallback,
@@ -105,7 +105,7 @@ import {
 } from './apiSetupHelpers'
 // import { markAsyncBoundary } from './helpers/useId'
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
-import { OptionMergeFunction } from '../dom/components/app/app.interface';
+import { type OptionMergeFunction } from '../dom/components/app/app.interface';
 // import { isReservedPrefix } from './componentPublicInstance';
 // import { traverse } from '../reactivity/watch';
 // import { UnwrapMixinsType } from './componentPublicInstance';

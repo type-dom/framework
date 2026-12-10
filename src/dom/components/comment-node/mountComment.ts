@@ -1,5 +1,5 @@
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
-import { RendererElement } from '../../../core/renderer/renderer';
+import { type RendererElement } from '../../../core/renderer/renderer';
 
 export function mountComment(element: TypeNode, container: RendererElement) {
   // console.warn('mount comment . ');

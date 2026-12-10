@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeProgress, ProgressProps } from './progress.interface';
+import type { ITypeProgress, ProgressProps } from './progress.interface';
 
 export abstract class TypeProgress<Props extends ProgressProps = ProgressProps> extends TypeHtml<Props> implements ITypeProgress {
   dom: HTMLProgressElement;

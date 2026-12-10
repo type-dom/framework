@@ -1,5 +1,5 @@
 import { TypeOptGroup } from '../../../../core/abstracts/type-html/opt-group/opt-group.abstract';
-import { OptGroupProps } from '../../../../core/abstracts/type-html/opt-group/opt-group.interface';
+import type { OptGroupProps } from '../../../../core/abstracts/type-html/opt-group/opt-group.interface';
 import { addAttrName } from '../../../modules/attribute';
 import type { IOptGroup } from './opt-group.interface';
 

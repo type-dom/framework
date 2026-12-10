@@ -2,13 +2,13 @@
  * 组装属性
  * 根据提供的配置参数构建属性
  */
-import { AnyFn, isDataset, isModelListener, isOn } from '@type-dom/utils';
+import { type AnyFn, isDataset, isModelListener, isOn } from '@type-dom/utils';
 import { addAttrClass, addAttrObj } from '../../dom/modules/attribute';
 import { addStyleObj } from '../../dom/modules/style/style';
 // import { patchEvent } from '../../dom/modules/events';
 import { addEmits, addEvent } from '../event-emitter/event-emitter';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
-import { TypeProps } from '../abstracts/type-node/type-node.interface';
+import type { TypeProps } from '../abstracts/type-node/type-node.interface';
 // import { onMounted } from '../apiLifecycle';
 import { isEmitListener } from '../componentEmits';
 

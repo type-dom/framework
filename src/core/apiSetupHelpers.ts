@@ -1,12 +1,12 @@
-import { isArray, isFunction, LooseRequired, Prettify } from '@type-dom/utils';
+import { isArray, isFunction, type LooseRequired, type Prettify } from '@type-dom/utils';
 // import { warn } from '../utils/debug';
 import { type Attributes   } from '../dom/modules/attribute/attribute.interface';
-import { Ref, unref } from '../reactivity';
-import { Data, getCurrentInstance } from './component';
-import { ISlots } from './abstracts/type-node/type-node.interface';
+import { type Ref, unref } from '../reactivity';
+import { type Data, getCurrentInstance } from './component';
+import { type ISlots } from './abstracts/type-node/type-node.interface';
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
-import { EmitsOptions, ObjectEmitsOptions } from './componentEmits';
-import {
+import type { EmitsOptions, ObjectEmitsOptions } from './componentEmits';
+import type {
   ComponentObjectPropsOptions,
   ComponentPropsOptions, ExtractPropTypes, PropOptions
 } from './componentProps';

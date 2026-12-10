@@ -1,7 +1,7 @@
 import { capitalize, hyphenate, isArray, isString, camelize } from '@type-dom/utils'
 // import { camelize, warn } from '@vue/runtime-core'
 import { warn } from '../../../core/warning';
-import { VShowElement, vShowOriginalDisplay, vShowHidden } from '../../../core/transforms/initShow';
+import { type VShowElement, vShowOriginalDisplay, vShowHidden } from '../../../core/transforms/initShow';
 import { CSS_VAR_TEXT } from '../../helpers/useCssVars';
 // import {
 //   type VShowElement,

@@ -1,11 +1,11 @@
 import { isArray, isObject, toNumber } from '@type-dom/utils';
-import { Hook, TypeTransitionProps, } from '../../../core/abstracts/type-transition/type-transition.interface';
+import type { Hook, TypeTransitionProps, } from '../../../core/abstracts/type-transition/type-transition.interface';
 import {
   ANIMATION, TransitionUtil, vtcKey,
-  CSSTransitionInfo,
-  TransitionProps,
-  StylePropertiesKey,
-  ElementWithTransition
+  type CSSTransitionInfo,
+  type TransitionProps,
+  type StylePropertiesKey,
+  type ElementWithTransition
 } from './transition.interface';
 
 const DOMTransitionPropsValidators = {

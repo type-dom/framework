@@ -1,5 +1,5 @@
 import { TypeAside } from '../../../../core/abstracts/type-html/aside/aside.abstract';
-import { AsideProps } from '../../../../core/abstracts/type-html/aside/aside.interface';
+import type { AsideProps } from '../../../../core/abstracts/type-html/aside/aside.interface';
 import type { IAside } from './aside.interface';
 
 export class Aside extends TypeAside implements IAside {

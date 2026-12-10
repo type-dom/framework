@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeDfn, DfnProps } from './dfn.interface';
+import type { ITypeDfn, DfnProps } from './dfn.interface';
 
 export abstract class TypeDfn<Props extends DfnProps = DfnProps> extends TypeHtml<Props> implements ITypeDfn {
   dom: HTMLElement;

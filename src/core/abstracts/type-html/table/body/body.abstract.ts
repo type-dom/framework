@@ -1,5 +1,5 @@
 import { TypeHtml } from '../../type-html.abstract';
-import { ITypeTableBody, TableBodyProps } from './body.interface';
+import type { ITypeTableBody, TableBodyProps } from './body.interface';
 
 export abstract class TypeTableBody<Props extends TableBodyProps = TableBodyProps> extends TypeHtml<Props> implements ITypeTableBody {
   dom: HTMLTableSectionElement;

@@ -1,5 +1,5 @@
 // import { AnyFn } from '@type-dom/utils';
-import { TypeElement } from '../abstracts/type-element/type-element.abstract';
+import type { TypeElement } from '../abstracts/type-element/type-element.abstract';
 
 // export interface IEventEmitter {
 //   on(event: string, listener: AnyFn): void;

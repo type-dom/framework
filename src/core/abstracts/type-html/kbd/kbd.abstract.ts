@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeKbd, KbdProps } from './kbd.interface';
+import type { ITypeKbd, KbdProps } from './kbd.interface';
 
 export abstract class TypeKbd<Props extends KbdProps = KbdProps> extends TypeHtml<Props> implements ITypeKbd {
   dom: HTMLElement;

@@ -1,6 +1,6 @@
 import { NO } from '@type-dom/utils';
-import { AppContext } from './app.interface';
-import { App } from './app.class';
+import { type AppContext } from './app.interface';
+import type { App } from './app.class';
 
 export function createAppContext(): AppContext {
   return {

@@ -1,5 +1,5 @@
 // import type { VNode } from './vnode'
-import { AnyFn, isFunction, isString } from '@type-dom/utils';
+import { type AnyFn, isFunction, isString } from '@type-dom/utils';
 import {
   // type ComponentInternalInstance,
   // type ConcreteComponent,
@@ -9,8 +9,12 @@ import {
 // import { isFunction, isString } from '@vue/shared'
 // import { isRef, pauseTracking, resetTracking, toRaw } from '@vue/reactivity'
 import { ErrorCodes, callWithErrorHandling } from './errorHandling'
-import { isRef, toRaw } from '../reactivity';
-import { TypeNode } from './abstracts/type-node/type-node.abstract';
+// Direct imports (not the reactivity barrel) to avoid triggering
+// reactivity/index -> watch -> vnode -> app -> type-fragment -> type-element
+// -> TextNode -> TypeNode (TDZ) cycle.
+import { isRef } from '../reactivity/ref';
+import { toRaw } from '../reactivity/reactive';
+import type { TypeNode } from './abstracts/type-node/type-node.abstract';
 
 // type ComponentVNode = TypeNode & {
 //   type: TypeNode // ConcreteComponent

@@ -1,4 +1,4 @@
-import { Attributes } from '../../../../dom/modules/attribute/attribute.interface';
+import { type Attributes } from '../../../../dom/modules/attribute/attribute.interface';
 import type { ITypeHtml, HtmlProps } from '../type-html.interface';
 
 export interface ITypeSlot extends ITypeHtml {

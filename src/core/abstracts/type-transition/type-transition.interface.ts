@@ -1,7 +1,7 @@
 // 对应 BaseTransition
 import { TypeNode } from '../type-node/type-node.abstract';
-import { RendererElement } from '../../renderer/renderer';
-import {
+import { type RendererElement } from '../../renderer/renderer';
+import type {
   ITypeFragment,
   FragmentProps,
 } from '../type-fragment/type-fragment.interface';

@@ -1,5 +1,5 @@
 import { TypeLabel } from '../../../../core/abstracts/type-html/label/label.abstract';
-import { LabelProps } from '../../../../core/abstracts/type-html/label/label.interface';
+import type { LabelProps } from '../../../../core/abstracts/type-html/label/label.interface';
 import { addAttrName } from '../../../modules/attribute';
 import { TextNode } from '../../text-node/text-node.class';
 import type { Input } from '../input/input.class';

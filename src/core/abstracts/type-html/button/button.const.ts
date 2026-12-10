@@ -1,5 +1,5 @@
 // todo 具体样式应该在自定义组件中设置，而不是在基类中设置。
-import { CSSProperties } from '../../../../dom/modules/style/style.interface';
+import type { CSSProperties } from '../../../../dom/modules/style/style.interface';
 
 export const buttonStyle: Partial<CSSProperties> = {
   // appearance: 'none',

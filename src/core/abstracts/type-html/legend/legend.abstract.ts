@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeLegend, LegendProps } from './legend.interface';
+import type { ITypeLegend, LegendProps } from './legend.interface';
 
 export abstract class TypeLegend<Props extends LegendProps = LegendProps> extends TypeHtml<Props> implements ITypeLegend {
   dom: HTMLLegendElement;

@@ -1,7 +1,7 @@
 /**
  * 虚拟dom的数据结构字面量接口。
  */
-import { Property } from '@type-dom/css-type';
+import type { Property } from '@type-dom/css-type';
 import type { ITypeNode } from '../type-node/type-node.interface';
 
 /**

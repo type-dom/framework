@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeFooter, FooterProps } from './footer.interface';
+import type { ITypeFooter, FooterProps } from './footer.interface';
 
 export abstract class TypeFooter<Props extends FooterProps = FooterProps> extends TypeHtml<Props> implements ITypeFooter {
   dom: HTMLElement;

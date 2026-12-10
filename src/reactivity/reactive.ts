@@ -10,7 +10,7 @@
 //   shallowCollectionHandlers,
 //   shallowReadonlyCollectionHandlers,
 // } from './collectionHandlers'
-import { isRef, MaybeRef,
+import { isRef, type MaybeRef,
   // RawSymbol,
   // Ref, // UnwrapRefSimple
 } from './ref';

@@ -1,5 +1,5 @@
 import { TypeA } from '../../../../core/abstracts/type-html/a/a.abstract';
-import { AProps } from '../../../../core/abstracts/type-html/a/a.interface';
+import type { AProps } from '../../../../core/abstracts/type-html/a/a.interface';
 import type { IA } from './a.interface';
 
 export class A extends TypeA implements IA {

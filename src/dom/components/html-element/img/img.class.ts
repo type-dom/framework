@@ -1,5 +1,5 @@
 import { TypeImg } from '../../../../core/abstracts/type-html/img/img.abstract';
-import { ImgProps } from '../../../../core/abstracts/type-html/img/img.interface';
+import type { ImgProps } from '../../../../core/abstracts/type-html/img/img.interface';
 import type { IImg } from './img.interface';
 
 export class Img extends TypeImg implements IImg {

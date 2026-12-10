@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeLI, LIProps } from './li.interface';
+import type { ITypeLI, LIProps } from './li.interface';
 
 /**
  * 列表项 list item

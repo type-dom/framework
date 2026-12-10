@@ -1,9 +1,9 @@
 import { NodeName } from '../../../core/enums';
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
-import { TypeElement } from '../../../core/abstracts/type-element/type-element.abstract';
-import { RendererElement } from '../../../core/renderer/renderer';
+import type { TypeElement } from '../../../core/abstracts/type-element/type-element.abstract';
+import { type RendererElement } from '../../../core/renderer/renderer';
 import { mountComment } from './mountComment';
-import { ICommentNode } from './comment-node.interface';
+import { type ICommentNode } from './comment-node.interface';
 /**
  * CommentNode 类表示注释节点，继承自 TypeNode 类
  * 用于创建和管理 HTML 注释节点

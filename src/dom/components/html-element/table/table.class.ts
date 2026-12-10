@@ -1,5 +1,5 @@
 import { TypeTable } from '../../../../core/abstracts/type-html/table/table.abstract';
-import { TableProps } from '../../../../core/abstracts/type-html/table/table.interface';
+import type { TableProps } from '../../../../core/abstracts/type-html/table/table.interface';
 import { TableRow } from './row/row.class';
 import { TableHead } from './head/head.class';
 import type { ITable } from './table.interface';

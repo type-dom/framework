@@ -32,7 +32,7 @@
 //   isReservedProp,
 // } from '../../shared';
 import {
-  IfAny,
+  type IfAny,
   camelize,
   capitalize,
   isObject,
@@ -52,7 +52,7 @@ import {
 } from '@type-dom/utils';
 
 import { toRaw } from '../reactivity';
-import { AppContext } from '../dom/components/app/app.interface';
+import { type AppContext } from '../dom/components/app/app.interface';
 // import { TriggerOpTypes } from '../operations';
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
 // import {

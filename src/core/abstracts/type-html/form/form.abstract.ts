@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeForm, FormProps } from './form.interface';
+import type { ITypeForm, FormProps } from './form.interface';
 
 export abstract class TypeForm<Props extends FormProps = FormProps> extends TypeHtml<Props> implements ITypeForm {
   dom: HTMLFormElement;

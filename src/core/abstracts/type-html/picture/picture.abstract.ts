@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypePicture, PictureProps } from './picture.interface';
+import type { ITypePicture, PictureProps } from './picture.interface';
 
 export abstract class TypePicture<Props extends PictureProps = PictureProps> extends TypeHtml<Props> implements ITypePicture {
   dom: HTMLPictureElement;

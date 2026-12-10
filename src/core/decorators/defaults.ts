@@ -1,4 +1,4 @@
-import { TypeProps } from '../abstracts/type-node/type-node.interface';
+import type { TypeProps } from '../abstracts/type-node/type-node.interface';
 import { assignProps } from '../helpers/assignProps';
 import { onBeforeCreate } from '../apiLifecycle';
 

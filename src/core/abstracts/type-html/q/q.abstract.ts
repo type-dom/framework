@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeQ, QProps } from './q.interface';
+import type { ITypeQ, QProps } from './q.interface';
 
 export abstract class TypeQ<Props extends QProps = QProps> extends TypeHtml<Props> implements ITypeQ {
   dom: HTMLQuoteElement;

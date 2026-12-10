@@ -1,6 +1,6 @@
 import { TypeElement } from '../type-element/type-element.abstract';
-import { ITypeFragment, FragmentProps } from './type-fragment.interface';
-import { RendererElement } from '../../renderer/renderer';
+import type { ITypeFragment, FragmentProps } from './type-fragment.interface';
+import { type RendererElement } from '../../renderer/renderer';
 import { mountFragment } from './mountFragment';
 
 /**

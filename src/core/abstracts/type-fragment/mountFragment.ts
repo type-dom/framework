@@ -6,7 +6,7 @@ import { listenEvents } from '../../event-emitter/event-emitter';
 import { hasVIf, transformIf } from '../../transforms/vIf';
 import { transformShow } from '../../transforms/vShow';
 import { transformModel } from '../../transforms/vModel';
-import { RendererElement } from '../../renderer/renderer';
+import { type RendererElement } from '../../renderer/renderer';
 import { mountChildren } from '../../renderer/mountChildren';
 import { renderAnchor } from '../../renderer/anchor';
 import { renderFragment } from '../../renderer/renderFragment';

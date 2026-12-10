@@ -5,7 +5,7 @@ import { TypeNode } from '../type-node/type-node.abstract';
 import { callWithAsyncErrorHandling, ErrorCodes } from '../../errorHandling';
 import { isSameNodeType } from '../../helpers/isSameVNodeType';
 import { NodeName } from '../../enums';
-import {
+import type {
   Hook,
   TransitionElement,
   TransitionHookCaller,

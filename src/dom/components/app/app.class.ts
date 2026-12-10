@@ -1,13 +1,15 @@
-import { AnyFn, hasOwn, isFunction } from '@type-dom/utils';
+import { type AnyFn, hasOwn, isFunction } from '@type-dom/utils';
 import type { InjectionKey } from '../../../core/apiInject';
 import { TypeFragment } from '../../../core/abstracts/type-fragment/type-fragment.abstract';
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
 import { warn } from '../../../core/warning';
+import { _setAppClass } from '../../../core/apiCreateApp';
+import { setCurrentApp, getCurrentApp } from '../../../core/apiInject';
 import type { Plugin } from '../../../core/apiCreateApp';
 import { callWithAsyncErrorHandling, ErrorCodes } from '../../../core/errorHandling';
 // import { callWithAsyncErrorHandling, ErrorCodes } from '../../../core/errorHandling';
 import { createAppContext } from './createAppContext';
-import { AppConfig, AppContext, AppProps, IApp } from './app.interface';
+import type { AppConfig, AppContext, AppProps, IApp } from './app.interface';
 
 export class App extends TypeFragment<AppProps> implements IApp {
   className: 'App';
@@ -69,12 +71,12 @@ export class App extends TypeFragment<AppProps> implements IApp {
   }
 
   runWithContext(fn: AnyFn) {
-    const lastApp = currentApp
-    currentApp = this as App;
+    const lastApp = getCurrentApp()
+    setCurrentApp(this as App);
     try {
       return fn()
     } finally {
-      currentApp = lastApp
+      setCurrentApp(lastApp)
     }
   }
   onUnmount(cleanupFn: () => void) {
@@ -113,4 +115,5 @@ export class App extends TypeFragment<AppProps> implements IApp {
  * @internal Used to identify the current app when using `inject()` within
  * `app.runWithContext()`.
  */
-export let currentApp: App | null = null
+// Register App class with apiCreateApp (late binding to break circular dependency)
+_setAppClass(App);

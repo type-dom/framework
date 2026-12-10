@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeTitle, TitleProps } from './title.interface';
+import type { ITypeTitle, TitleProps } from './title.interface';
 
 export abstract class TypeTitle<Props extends TitleProps = TitleProps> extends TypeHtml<Props> implements ITypeTitle {
   dom: HTMLTitleElement;

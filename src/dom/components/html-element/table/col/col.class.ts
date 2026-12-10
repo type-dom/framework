@@ -1,5 +1,5 @@
 import { TypeTableCol } from '../../../../../core/abstracts/type-html/table/col/col.abstract';
-import { TableColProps } from '../../../../../core/abstracts/type-html/table/col/col.interface';
+import type { TableColProps } from '../../../../../core/abstracts/type-html/table/col/col.interface';
 import type { ITableCol } from './col.interface';
 
 export class TableCol extends TypeTableCol implements ITableCol {

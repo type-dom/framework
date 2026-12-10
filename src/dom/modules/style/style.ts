@@ -1,4 +1,4 @@
-import { Property } from '@type-dom/css-type';
+import { type Property } from '@type-dom/css-type';
 import {
   // camelToDash,
   colorFormat,
@@ -14,11 +14,11 @@ import {
 } from '@type-dom/utils';
 import { effect } from '@type-dom/signals';
 import { toRaw } from '../../../reactivity/reactive';
-import { isRef, MaybeRef, } from '../../../reactivity/ref';
-import { TypeProps } from '../../../core/abstracts/type-node/type-node.interface';
+import { isRef, type MaybeRef, } from '../../../reactivity/ref';
+import type { TypeProps } from '../../../core/abstracts/type-node/type-node.interface';
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
-import { Attributes } from '../attribute/attribute.interface';
-import { CSSProperties, RawStyle, StyleValue } from './style.interface';
+import type { Attributes } from '../attribute/attribute.interface';
+import type { CSSProperties, RawStyle, StyleValue } from './style.interface';
 // import { patchStyle } from './patchStyle';
 
 // get clientHeight(): string {

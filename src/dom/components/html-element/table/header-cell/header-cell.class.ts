@@ -1,5 +1,5 @@
 import { TypeTableHeaderCell } from '../../../../../core/abstracts/type-html/table/header-cell/header-cell.abstract';
-import { TableHeaderCellProps } from '../../../../../core/abstracts/type-html/table/header-cell/header-cell.interface';
+import type { TableHeaderCellProps } from '../../../../../core/abstracts/type-html/table/header-cell/header-cell.interface';
 import type { ITableHeaderCell } from './header-cell.interface';
 
 // 表格表头

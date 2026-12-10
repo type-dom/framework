@@ -1,5 +1,5 @@
 import { TypeUL } from '../../../../core/abstracts/type-html/ul/ul.abstract';
-import { ULProps } from '../../../../core/abstracts/type-html/ul/ul.interface';
+import type { ULProps } from '../../../../core/abstracts/type-html/ul/ul.interface';
 import type { IUL } from './ul.interface';
 
 export class UL extends TypeUL implements IUL {

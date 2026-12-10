@@ -1,7 +1,7 @@
 import { Computed, Signal } from '@type-dom/signals';
-import { MaybeRef, ToMaybeRefs } from '../../../reactivity/ref';
-import { EventHandlers, Events } from '../../../core/event-emitter/event-emitter.interface';
-import { StyleValue } from '../style/style.interface';
+import type { MaybeRef, ToMaybeRefs } from '../../../reactivity/ref';
+import type { EventHandlers, Events } from '../../../core/event-emitter/event-emitter.interface';
+import type { StyleValue } from '../style/style.interface';
 
 /**
  * class: active

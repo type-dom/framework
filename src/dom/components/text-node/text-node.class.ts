@@ -1,10 +1,10 @@
 import { isMustache } from '@type-dom/utils';
 import { Dayjs } from 'dayjs';
-import { MaybeRef, isRef, unref, watch, } from '../../../reactivity';
+import { type MaybeRef, isRef, unref, watch, } from '../../../reactivity';
 import { NodeName } from '../../../core/enums';
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';
-import { TypeElement } from '../../../core/abstracts/type-element/type-element.abstract';
-import { RendererElement } from '../../../core/renderer/renderer';
+import type { TypeElement } from '../../../core/abstracts/type-element/type-element.abstract';
+import { type RendererElement } from '../../../core/renderer/renderer';
 import { mustacheNode } from '../../../util';
 import { mountText } from './mountText';
 import type { ITextNode, TextProps } from './text-node.interface';

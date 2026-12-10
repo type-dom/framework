@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeWbr, WbrProps } from './wbr.interface';
+import type { ITypeWbr, WbrProps } from './wbr.interface';
 
 export abstract class TypeWbr<Props extends WbrProps = WbrProps> extends TypeHtml<Props> implements ITypeWbr {
   dom: HTMLElement;

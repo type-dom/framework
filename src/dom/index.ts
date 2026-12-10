@@ -35,7 +35,7 @@
 
 import { isString } from '@type-dom/utils';
 import { warn } from '../core/warning';
-import { ElementNamespace, RendererElement } from '../core/renderer/renderer';
+import type { ElementNamespace, RendererElement } from '../core/renderer/renderer';
 
 /**
  * This is a stub implementation to prevent the need to use dom types.

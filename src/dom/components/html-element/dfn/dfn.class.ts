@@ -1,5 +1,5 @@
 import { TypeDfn } from '../../../../core/abstracts/type-html/dfn/dfn.abstract';
-import { DfnProps } from '../../../../core/abstracts/type-html/dfn/dfn.interface';
+import type { DfnProps } from '../../../../core/abstracts/type-html/dfn/dfn.interface';
 import type { IDfn } from './dfn.interface';
 
 export class Dfn extends TypeDfn implements IDfn {

@@ -1,4 +1,4 @@
-import { IntrinsicElementAttributes } from '../../../../dom/modules/attribute';
+import type { IntrinsicElementAttributes } from '../../../../dom/modules/attribute';
 import type { ITypeHtml, HtmlProps } from '../type-html.interface';
 
 export interface ITypeInput extends ITypeHtml {

@@ -1,6 +1,6 @@
 // import { markRaw } from '@vue/reactivity'
 
-import { AnyFn } from '@type-dom/utils'
+import { type AnyFn } from '@type-dom/utils'
 
 export enum TestNodeTypes {
   TEXT = 'text',

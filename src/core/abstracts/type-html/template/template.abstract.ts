@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeTemplate, TemplateProps } from './template.interface';
+import type { ITypeTemplate, TemplateProps } from './template.interface';
 
 export abstract class TypeTemplate<Props extends TemplateProps = TemplateProps> extends TypeHtml<Props> implements ITypeTemplate {
   dom: HTMLTemplateElement;

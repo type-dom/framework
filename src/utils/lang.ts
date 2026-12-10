@@ -1,4 +1,4 @@
-import { IJsonData } from '../interface';
+import { type IJsonData } from '../interface';
 
 /**
  * unicode letters used for parsing html tags, component names and property paths.

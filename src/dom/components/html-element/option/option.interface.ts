@@ -1,4 +1,4 @@
-import { ITypeOption, } from '../../../../core/abstracts/type-html/option/option.interface';
+import { type ITypeOption, } from '../../../../core/abstracts/type-html/option/option.interface';
 
 export interface IOption extends ITypeOption {
   className: 'Option';

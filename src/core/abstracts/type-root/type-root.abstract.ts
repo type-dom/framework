@@ -1,6 +1,6 @@
 import { TypeHtml } from '../type-html/type-html.abstract';
 import type { ITypeRoot } from './type-root.interface';
-import { HtmlProps } from '../type-html';
+import type { HtmlProps } from '../type-html';
 
 /**
  * TypeRoot是一个元素根节点抽象类

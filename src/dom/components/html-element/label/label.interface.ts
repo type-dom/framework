@@ -1,4 +1,4 @@
-import { ITypeLabel } from '../../../../core';
+import { type ITypeLabel } from '../../../../core';
 
 export interface ILabel extends ITypeLabel {
   className: 'Label';

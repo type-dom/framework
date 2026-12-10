@@ -1,5 +1,5 @@
 import { TypeB } from '../../../../core/abstracts/type-html/b/b.abstract';
-import { BProps } from '../../../../core/abstracts/type-html/b/b.interface';
+import type { BProps } from '../../../../core/abstracts/type-html/b/b.interface';
 import type { IB } from './b.interface';
 
 export class B extends TypeB implements IB {

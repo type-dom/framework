@@ -1,4 +1,4 @@
-import { AnyFn, isArray, isFunction, isPromise } from '@type-dom/utils';
+import { type AnyFn, isArray, isFunction, isPromise } from '@type-dom/utils';
 import { LifecycleHooks } from './enums'
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
 import { popWarningContext, pushWarningContext, warn } from './warning';

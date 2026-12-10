@@ -1,4 +1,4 @@
-import { IPrimitive } from '@type-dom/utils';
+import { type IPrimitive } from '@type-dom/utils';
 
 /**
  * 一个通用的json数据结构的接口

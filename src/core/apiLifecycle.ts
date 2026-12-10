@@ -1,5 +1,5 @@
-import { AnyFn } from '@type-dom/utils';
-import { DebuggerEvent } from '../debug';
+import type { AnyFn } from '@type-dom/utils';
+import type { DebuggerEvent } from '../debug';
 import { LifecycleHooks } from './enums';
 import { currentInstance } from './component';
 import { TypeNode } from './abstracts/type-node/type-node.abstract';

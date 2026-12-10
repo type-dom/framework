@@ -1,6 +1,6 @@
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
-import { ISvgFilter } from './filter.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import { type ISvgFilter } from './filter.interface';
 
 export class SvgFilter extends TypeSvg implements ISvgFilter {
   nodeName: 'filter';

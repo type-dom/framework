@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeOutput, OutputProps } from './output.interface';
+import type { ITypeOutput, OutputProps } from './output.interface';
 
 export abstract class TypeOutput<Props extends OutputProps = OutputProps> extends TypeHtml<Props> implements ITypeOutput {
   dom: HTMLOutputElement;

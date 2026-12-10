@@ -1,4 +1,4 @@
-import { RendererNode } from './renderer';
+import { type RendererNode } from './renderer';
 
 /**
  * 移除两个节点之间的所有节点

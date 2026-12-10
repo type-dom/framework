@@ -1,6 +1,6 @@
 /// <reference types="node" />
-import { AnyFn } from '@type-dom/utils';
-import { Options, QueueWorker } from './queue.interface';
+import { type AnyFn } from '@type-dom/utils';
+import type { Options, QueueWorker } from './queue.interface';
 import { QueueEvent } from './queue-event';
 
 export class Queue extends EventTarget {

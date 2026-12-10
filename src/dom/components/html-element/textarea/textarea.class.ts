@@ -1,6 +1,6 @@
-import { IPrimitive } from '@type-dom/utils';
+import { type IPrimitive } from '@type-dom/utils';
 import { TypeTextarea } from '../../../../core/abstracts/type-html/textarea/textarea.abstract';
-import { TextareaProps } from '../../../../core/abstracts/type-html/textarea/textarea.interface';
+import type { TextareaProps } from '../../../../core/abstracts/type-html/textarea/textarea.interface';
 import type { ITextarea } from './textarea.interface';
 
 export class Textarea extends TypeTextarea implements ITextarea {

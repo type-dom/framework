@@ -1,9 +1,9 @@
 import { setDomStyle } from '@type-dom/utils';
-import { isRef, MaybeRef, unref, watch } from '../../reactivity';
+import { isRef, type MaybeRef, unref, watch } from '../../reactivity';
 import { removeStyleProp } from '../../dom/modules/style/style';
-import { TransitionElement } from '../abstracts/type-transition/type-transition.interface';
+import { type TransitionElement } from '../abstracts/type-transition/type-transition.interface';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
-import { initShow, VShowElement, vShowOriginalDisplay } from './initShow';
+import { initShow, type VShowElement, vShowOriginalDisplay } from './initShow';
 
 export function transformShow(element: TypeNode) {
   if (element.props && Object.prototype.hasOwnProperty.call(element.props, 'vShow')) {

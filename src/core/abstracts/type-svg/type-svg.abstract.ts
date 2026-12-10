@@ -1,6 +1,6 @@
 // import { TypeElement } from '../../../core';
 import { TextNode } from '../../../dom/components/text-node/text-node.class';
-import { SVGAttributes } from '../../../dom/modules/attribute';
+import { type SVGAttributes } from '../../../dom/modules/attribute';
 import { TypeElement } from '../type-element/type-element.abstract';
 import type { ITypeSvg, SvgProps } from './type-svg.interface';
 

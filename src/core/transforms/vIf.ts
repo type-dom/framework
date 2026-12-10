@@ -1,12 +1,11 @@
 import { isRef, watch } from '../../reactivity';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
-import { TransitionElement } from '../abstracts/type-transition/type-transition.interface';
-import { RendererElement, } from '../renderer/renderer';
+import { type TransitionElement } from '../abstracts/type-transition/type-transition.interface';
+import { type RendererElement, } from '../renderer/renderer';
 import { renderAnchor } from '../renderer/anchor';
 import { renderFragment } from '../renderer/renderFragment';
-import { TypeFragment } from '../abstracts';
 import { removeBetween } from '../renderer/removeBetween';
-import { Teleport } from '../../dom';
+import type { Teleport } from '../../dom';
 
 /**
  * 处理基于条件的DOM挂载与卸载逻辑，用于实现类似vIf的指令功能。
@@ -126,10 +125,10 @@ export function processIfFalse(element: TypeNode, container: RendererElement) {
     // console.error('vIf is false and parentNode is undefined . ');
   } else {
     try {
-      if (element instanceof TypeFragment) {
+      if (element.dom instanceof DocumentFragment) {
         // fragment 子元素
         // 子节点如果有 Teleport 的, 子元素会挂载到 teleport.dom 上， 也会不渲染的。
-        renderFragment(element, container, false); // 把 fragment 的子节点移动到 DocumentFragment 上；
+        renderFragment(element as any, container, false); // 把 fragment 的子节点移动到 DocumentFragment 上；
         // 子元素中的 Teleport，要删除 targetStart/targetAnchor 之间的元素。否则tooltip 会触发显示
         // todo vIf 多层嵌套时，上层true时，下层false，要不要渲染？
         const teleports = element.findDownNodes('Teleport');
@@ -179,10 +178,10 @@ export const processIfTrue = (
     // console.error('parentNode is undefined . ');
   } else {
     try {
-      if (element instanceof TypeFragment) {
+      if (element.dom instanceof DocumentFragment) {
         // fragment 子元素
         // 子节点如果有 Teleport to 的, 子元素会挂载到 teleport.dom 上， 也会不渲染的。
-        renderFragment(element, container); // 把 fragment 的子节点显示出来；
+        renderFragment(element as any, container); // 把 fragment 的子节点显示出来；
 
         // 子元素中的 Teleport，要填回 targetStart/targetAnchor 之间的元素。
         // todo vIf 多层嵌套时，上层true时，下层false，要不要渲染？

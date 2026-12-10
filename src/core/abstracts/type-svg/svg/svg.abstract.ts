@@ -1,6 +1,6 @@
 import { setAttrObj } from '../../../../dom/modules/attribute';
 import { TypeSvg } from '../type-svg.abstract';
-import { SvgProps } from '../type-svg.interface';
+import type { SvgProps } from '../type-svg.interface';
 import type { ITypeSvgSvg } from './svg.interface';
 
 export abstract class TypeSvgSvg<Props extends SvgProps = SvgProps> extends TypeSvg implements ITypeSvgSvg {

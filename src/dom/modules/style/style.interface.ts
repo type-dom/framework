@@ -1,7 +1,7 @@
 export type { CSSProperties } from '@type-dom/css-type';
 import { Computed, Signal } from '@type-dom/signals';
-import { CSSProperties } from '@type-dom/css-type';
-import { MaybeRef, ToMaybeRefs } from '../../../reactivity/ref';
+import type { CSSProperties } from '@type-dom/css-type';
+import type { MaybeRef, ToMaybeRefs } from '../../../reactivity/ref';
 
 // export interface CSSProperties
 //   extends CSS.Properties<string | number>,

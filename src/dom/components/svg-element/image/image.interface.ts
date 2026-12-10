@@ -1,4 +1,4 @@
-import { CSSProperties } from '../../../modules/style/style.interface';
+import { type CSSProperties } from '../../../modules/style/style.interface';
 import type { ITypeSvg, SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 
 /**

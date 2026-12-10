@@ -1,8 +1,19 @@
 import { isFunction } from '@type-dom/utils';
-import { currentApp } from '../dom/components/app/app.class';
+import type { App } from '../dom/components/app/app.class';
 import { warn } from './warning'
 import { currentInstance } from './component';
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
+
+// currentApp is defined here (not imported from app.class) to break the
+// circular dependency: apiInject → app.class → type-fragment → type-element
+// → text-node → type-node (TDZ).
+let _currentApp: App | null = null;
+export function getCurrentApp(): App | null {
+  return _currentApp;
+}
+export function setCurrentApp(app: App | null): void {
+  _currentApp = app;
+}
 
 /**
  * 标记类型：用于唯一标识依赖注入的键
@@ -75,15 +86,15 @@ export function inject(
   // }
 
   // also support looking up from app-level provides w/ `app.runWithContext()`
-  if (instance || currentApp) {
+  if (instance || getCurrentApp()) {
     // #2400
     // to support `app.use` plugins,
     // fallback to appContext's `provides` if the instance is at root
     // #11488, in a nested createApp, prioritize using the provides from currentApp
     // #13212, for custom elements we must get injected values from its appContext
     // as it already inherits the provides object from the parent element
-    const provides = currentApp
-      ? currentApp.appContext.provides
+    const provides = getCurrentApp()
+      ? getCurrentApp()!.appContext.provides
       : instance
         ? instance.parent == null
           ? instance.appContext && instance.appContext.provides
@@ -113,7 +124,7 @@ export function inject(
  * user. One example is `useRoute()` in `vue-router`.
  */
 export function hasInjectionContext(): boolean {
-  return !!(currentInstance || currentApp); // || currentRenderingInstance || currentApp)
+  return !!(currentInstance || getCurrentApp()); // || currentRenderingInstance || currentApp)
 }
 
 function recursiveLookup(instance: TypeNode | null | undefined, key: string | symbol): any {

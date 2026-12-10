@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeSpan, SpanProps } from './span.interface';
+import type { ITypeSpan, SpanProps } from './span.interface';
 
 export abstract class TypeSpan<Props extends SpanProps = SpanProps> extends TypeHtml<Props> implements ITypeSpan {
   dom: HTMLSpanElement;

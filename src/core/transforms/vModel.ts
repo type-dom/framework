@@ -1,5 +1,5 @@
 import { watch } from '../../reactivity';
-import { InputHTMLAttributes } from '../../dom/modules/attribute';
+import { type InputHTMLAttributes } from '../../dom/modules/attribute';
 // import { addEventListener } from '../../../dom/modules/events'
 // import {
 //   assignKey,

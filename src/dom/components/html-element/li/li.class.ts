@@ -1,5 +1,5 @@
 import { TypeLI } from '../../../../core/abstracts/type-html/li/li.abstract';
-import { LIProps } from '../../../../core/abstracts/type-html/li/li.interface';
+import type { LIProps } from '../../../../core/abstracts/type-html/li/li.interface';
 import type { ILI } from './li.interface';
 
 export class LI extends TypeLI implements ILI {

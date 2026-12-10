@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeBr, BrProps } from './br.interface';
+import type { ITypeBr, BrProps } from './br.interface';
 
 export abstract class TypeBr<Props extends BrProps = BrProps> extends TypeHtml<Props> implements ITypeBr {
   dom: HTMLBRElement;

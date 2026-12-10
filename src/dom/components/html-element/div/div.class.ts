@@ -1,6 +1,6 @@
 // import { logger } from '@type-dom/decorators';
 import { TypeDiv } from '../../../../core/abstracts/type-html/div/div.abstract';
-import { DivProps } from '../../../../core/abstracts/type-html/div/div.interface';
+import type { DivProps } from '../../../../core/abstracts/type-html/div/div.interface';
 import type { IDiv } from './div.interface';
 
 // @logger.concrete(() => console.error('Div super . '))

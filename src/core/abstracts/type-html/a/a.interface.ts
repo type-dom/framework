@@ -1,5 +1,5 @@
-import { IntrinsicElementAttributes } from '../../../../dom/modules/attribute';
-import { MaybeRef } from '../../../../reactivity/ref';
+import type { IntrinsicElementAttributes } from '../../../../dom/modules/attribute';
+import type { MaybeRef } from '../../../../reactivity/ref';
 import type { ITypeHtml, HtmlProps } from '../type-html.interface';
 
 export interface ITypeA extends ITypeHtml {

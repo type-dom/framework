@@ -1,7 +1,7 @@
-import { ToMaybeRefs } from '../../../reactivity';
+import { type ToMaybeRefs } from '../../../reactivity';
 import type { ITextNode } from '../../../dom/components/text-node/text-node.interface';
-import { SVGAttributes } from '../../../dom/modules/attribute';
-import { TypeProps } from '../type-node/type-node.interface';
+import { type SVGAttributes } from '../../../dom/modules/attribute';
+import { type TypeProps } from '../type-node/type-node.interface';
 import type { ITypeElement } from '../type-element/type-element.interface';
 
 export interface ITypeSvg extends ITypeElement {

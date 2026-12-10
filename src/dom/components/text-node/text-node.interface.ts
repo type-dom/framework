@@ -1,6 +1,6 @@
 import type { ITypeNode, TypeProps } from '../../../core/abstracts/type-node/type-node.interface';
 import { NodeName } from '../../../core/enums';
-import { MaybeRef } from '../../../reactivity';
+import { type MaybeRef } from '../../../reactivity';
 import { Dayjs } from 'dayjs';
 
 /**

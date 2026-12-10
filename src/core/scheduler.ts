@@ -4,7 +4,7 @@ import {
   handleError,
 } from './errorHandling';
 // import { NOOP, isArray } from '@vue/shared'
-import { AnyFn, isArray } from '@type-dom/utils';
+import { type AnyFn, isArray } from '@type-dom/utils';
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
 // import { type ComponentInternalInstance, getComponentName } from './component'
 

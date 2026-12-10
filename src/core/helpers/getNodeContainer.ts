@@ -2,7 +2,7 @@ import { isString } from '@type-dom/utils';
 import { unref } from '../../reactivity';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 // import { RawDom } from '../type-element/type-element.interface';
-import { RealElement } from '../renderer/renderer';
+import { type RealElement } from '../renderer/renderer';
 
 /**
  * 获取组件挂载的dom

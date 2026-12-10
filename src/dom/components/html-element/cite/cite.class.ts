@@ -1,5 +1,5 @@
 import { TypeCite } from '../../../../core/abstracts/type-html/cite/cite.abstract';
-import { CiteProps } from '../../../../core/abstracts/type-html/cite/cite.interface';
+import type { CiteProps } from '../../../../core/abstracts/type-html/cite/cite.interface';
 import type { ICite } from './cite.interface';
 
 export class Cite extends TypeCite implements ICite {

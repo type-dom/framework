@@ -1,11 +1,11 @@
 import { isDescendant } from '@type-dom/utils';
-import { Teleport } from '../../dom/components/teleport/teleport.class';
+import type { Teleport } from '../../dom/components/teleport/teleport.class';
 import { unref } from '../../reactivity';
 import { getTarget } from '../helpers/getNodeContainer';
 import { nextTick } from '../scheduler';
 import { onMounted } from '../apiLifecycle';
 import { renderAnchor } from './anchor';
-import { RendererElement } from './renderer';
+import { type RendererElement } from './renderer';
 import { removeBetween } from './removeBetween';
 
 /**

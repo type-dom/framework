@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeStrong, StrongProps } from './strong.interface';
+import type { ITypeStrong, StrongProps } from './strong.interface';
 
 export abstract class TypeStrong<Props extends StrongProps = StrongProps> extends TypeHtml<Props> implements ITypeStrong {
   dom: HTMLElement;

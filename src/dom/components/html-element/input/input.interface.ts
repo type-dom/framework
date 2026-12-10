@@ -1,6 +1,6 @@
 // import { MaybeRef } from '../../../reactivity';
 // import { TypeProps } from '../../../core/type-node/type-node.interface';
-import { ITypeInput } from '../../../../core/abstracts/type-html/input/input.interface';
+import { type ITypeInput } from '../../../../core/abstracts/type-html/input/input.interface';
 // import type { InputEnum } from './input.enum';
 // import { InputHTMLAttributes } from '../../../core';
 

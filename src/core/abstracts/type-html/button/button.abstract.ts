@@ -1,7 +1,7 @@
+import type { HTMLAttributes } from '../../../../dom';
+import type { ToMaybeRefs } from '../../../../reactivity';
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeButton, ButtonProps } from './button.interface';
-import { HTMLAttributes } from '../../../../dom';
-import { ToMaybeRefs } from '../../../../reactivity';
+import type { ITypeButton, ButtonProps } from './button.interface';
 
 // 所有继承的具体类，应该统一成一个封装的自定义Button组件。
 export abstract class TypeButton<Props extends ButtonProps = ButtonProps, Attrs extends ToMaybeRefs<HTMLAttributes> = ToMaybeRefs<HTMLAttributes>>

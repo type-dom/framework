@@ -1,5 +1,5 @@
 import { TypeSpan } from '../../../../core/abstracts/type-html/span/span.abstract';
-import { SpanProps } from '../../../../core/abstracts/type-html/span/span.interface';
+import type { SpanProps } from '../../../../core/abstracts/type-html/span/span.interface';
 import type { ISpan } from './span.interface';
 
 export class Span extends TypeSpan implements ISpan {

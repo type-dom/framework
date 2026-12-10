@@ -1,5 +1,5 @@
 import { TypeHtml } from '../../type-html.abstract';
-import { ITypeTableCaption, TableCaptionProps } from './caption.interface';
+import type { ITypeTableCaption, TableCaptionProps } from './caption.interface';
 
 export abstract class TypeTableCaption<Props extends TableCaptionProps = TableCaptionProps> extends TypeHtml<Props> implements ITypeTableCaption {
   dom: HTMLTableCaptionElement;

@@ -39,8 +39,17 @@
 // import { RootRenderFunction } from './renderer/render';
 // import { ElementNamespace } from './renderer/renderer';
 // import { TypeEl } from './type-element/type-element.interface';
-import { App } from '../dom/components/app/app.class';
+import type { App } from '../dom/components/app/app.class';
 import { TypeElement } from './abstracts/type-element/type-element.abstract';
+
+// Late-bound App constructor to break circular dependency:
+// apiCreateApp → app.class → type-fragment → type-element → text-node → type-node (TDZ)
+// app.class.ts calls _setAppClass(App) when it is evaluated.
+type AppConstructor = new (params?: any) => App;
+let _AppClass: AppConstructor | undefined;
+export function _setAppClass(cls: AppConstructor): void {
+  _AppClass = cls;
+}
 // import { createAppContext } from '../dom/components/app/createAppContext';
 // import type { DefineComponent } from './apiDefineComponent'
 
@@ -302,7 +311,7 @@ export type Plugin<
     //   //   }
     //   // },
     // })
-    const app = new App({
+    const app = new (_AppClass as AppConstructor)({
       slot: rootComponent
     });
     app.component = rootComponent;

@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeMark, MarkProps } from './mark.interface';
+import type { ITypeMark, MarkProps } from './mark.interface';
 
 export abstract class TypeMark<Props extends MarkProps = MarkProps> extends TypeHtml<Props> implements ITypeMark {
   dom: HTMLElement;

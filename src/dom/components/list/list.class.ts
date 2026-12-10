@@ -1,13 +1,13 @@
 import { isArray, isNumber } from '@type-dom/utils';
 import { isSignal, isComputed, toRaw, unref, watch } from '../../../reactivity';
-import { IChild } from '../../../core/abstracts/type-node/type-node.interface';
+import { type IChild } from '../../../core/abstracts/type-node/type-node.interface';
 import { TypeFragment } from '../../../core/abstracts/type-fragment/type-fragment.abstract';
 import { getNodeContainer } from '../../../core/helpers/getNodeContainer';
 import { createAnchor } from '../../../core/renderer/anchor';
 import { removeBetween } from '../../../core/renderer/removeBetween';
-import { RendererNode } from '../../../core/renderer/renderer';
+import { type RendererNode } from '../../../core/renderer/renderer';
 import { setAttrProp } from '../../modules/attribute';
-import { IList, ListProps } from './list.interface';
+import type { IList, ListProps } from './list.interface';
 import { compareMixedArrays } from './compareArrays';
 
 // todo  多层嵌套时，有问题；

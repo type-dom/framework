@@ -1,4 +1,4 @@
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 import { TypeSvgSvg } from '../../../../core/abstracts/type-svg/svg/svg.abstract';
 import type { ISvgSvg } from './svg.interface';
 

@@ -1,4 +1,4 @@
-import { IDeque } from './deque.interface';
+import { type IDeque } from './deque.interface';
 
 export class Deque<T> implements IDeque<T> {
   private items: T[] = [];

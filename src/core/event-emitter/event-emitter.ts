@@ -2,12 +2,12 @@
  * 批量添加事件监听器
  * @param emits 包含事件名称与监听器的映射对象
  */
-import { AnyFn, convertEventName, isArray, isOn, toHandlerKey } from '@type-dom/utils';
+import { type AnyFn, convertEventName, isArray, isOn, toHandlerKey } from '@type-dom/utils';
 import { patchEvent } from '../../dom/modules/events';
-import { EmitsOptions } from '../componentEmits';
+import { type EmitsOptions } from '../componentEmits';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 import { NodeName } from "../enums";
-import { IEvent, IEvents } from "./event-emitter.interface";
+import type { IEvent, IEvents } from "./event-emitter.interface";
 
 export const addEmits = (node: TypeNode, emits?: EmitsOptions) => {
   // 遍历事件映射，为每个事件名称添加监听器

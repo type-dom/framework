@@ -1,5 +1,5 @@
 import { TypeTableCaption } from '../../../../../core/abstracts/type-html/table/caption/caption.abstract';
-import { TableCaptionProps } from '../../../../../core/abstracts/type-html/table/caption/caption.interface';
+import type { TableCaptionProps } from '../../../../../core/abstracts/type-html/table/caption/caption.interface';
 import type { ITableCaption } from './caption.interface';
 
 export class TableCaption extends TypeTableCaption implements ITableCaption {

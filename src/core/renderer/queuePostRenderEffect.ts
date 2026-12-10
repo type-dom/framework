@@ -1,4 +1,4 @@
-import { queuePostFlushCb, SchedulerJobs } from '../scheduler';
+import { queuePostFlushCb, type SchedulerJobs } from '../scheduler';
 
 export const queuePostRenderEffect: (
   fn: SchedulerJobs,

@@ -12,6 +12,7 @@
 //   normalizeClass,
 //   normalizeStyle,
 // } from '@vue/shared'
+console.error('DBG vnode: ENTERED, about to evaluate imports');
 import {
   // EMPTY_ARR,
   extend,
@@ -50,7 +51,7 @@ import type { AppContext } from '../dom/components/app/app.interface';
 //   isSuspense,
 // } from './components/Suspense'
 // import type { DirectiveBinding } from './directives'
-import { isRef, /*ReactiveFlags, */ Ref } from '../reactivity';
+import { isRef, /*ReactiveFlags, */ type Ref } from '../reactivity';
 import { type TransitionHooks, // setTransitionHooks,
 } from './abstracts/type-transition/type-transition.interface';
 // import { warn } from './warning'

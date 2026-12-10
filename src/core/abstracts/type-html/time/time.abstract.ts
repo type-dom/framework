@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeTime, TimeProps } from './time.interface';
+import type { ITypeTime, TimeProps } from './time.interface';
 
 export abstract class TypeTime<Props extends TimeProps = TimeProps> extends TypeHtml<Props> implements ITypeTime {
   dom: HTMLTimeElement;

@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeLabel, LabelProps } from './label.interface';
+import type { ITypeLabel, LabelProps } from './label.interface';
 
 export abstract class TypeLabel<Props extends LabelProps = LabelProps> extends TypeHtml<Props> implements ITypeLabel {
   dom: HTMLLabelElement;

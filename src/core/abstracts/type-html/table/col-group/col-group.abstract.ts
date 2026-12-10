@@ -1,5 +1,5 @@
 import { TypeHtml } from '../../type-html.abstract';
-import { ITypeTableColGroup, TableColGroupProps } from './col-group.interface';
+import type { ITypeTableColGroup, TableColGroupProps } from './col-group.interface';
 
 export abstract class TypeTableColGroup<Props extends TableColGroupProps = TableColGroupProps> extends TypeHtml<Props> implements ITypeTableColGroup {
   dom: HTMLTableColElement;

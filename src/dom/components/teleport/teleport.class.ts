@@ -1,17 +1,17 @@
 // import { logger } from '@type-dom/decorators';
 // import { logger } from '@type-dom/utils';
-import { MaybeRef, unref, watch } from '../../../reactivity';
+import { type MaybeRef, unref, watch } from '../../../reactivity';
 import { TypeElement } from '../../../core/abstracts/type-element/type-element.abstract';
 import { TypeFragment } from '../../../core/abstracts/type-fragment/type-fragment.abstract';
 import { transformSlot } from '../../../core/transforms/transformSlot';
-import { RawDom, RendererElement } from '../../../core/renderer/renderer';
+import type { RawDom, RendererElement } from '../../../core/renderer/renderer';
 import { renderTeleport } from '../../../core/renderer/renderTeleport';
 import { createAnchor } from '../../../core/renderer/anchor';
 // import { onMounted } from '../../../core/apiLifecycle';
 // import { remove as hostRemove } from '../../../core/renderer/remove'
 // import { unmount } from '../../../core/renderer/unmount';
 // import { nextFrame } from '../transition/transition.util';
-import { ITeleport, TeleportProps } from './teleport.interface';
+import type { ITeleport, TeleportProps } from './teleport.interface';
 
 /**
  * teleport

@@ -3,7 +3,7 @@ import { Dayjs } from 'dayjs';
 import { TextNode } from '../../../dom/components/text-node/text-node.class';
 import { emptyAppContext, } from '../../../dom/components/app/createAppContext';
 import {
-  Attributes,
+  type Attributes,
   addAttrProp,
   renderAttrObj,
   resetAttrObj,
@@ -12,15 +12,15 @@ import {
 } from '../../../dom/modules/attribute';
 import { renderStyleObj, resetStyleObj, addStyleObj, setStyleObj
 } from '../../../dom/modules/style/style';
-import { StyleValue } from '../../../dom/modules/style/style.interface';
-import { isRef, Ref, unref } from '../../../reactivity';
+import type { StyleValue } from '../../../dom/modules/style/style.interface';
+import { isRef, type Ref, unref } from '../../../reactivity';
 import { findDown } from '../../helpers/findDown';
 import { useRecurseRender } from '../../helpers/useRecurseRender';
 import { transformSlot } from '../../transforms/transformSlot';
-import { RendererElement } from '../../renderer/renderer';
+import { type RendererElement } from '../../renderer/renderer';
 import { renderElement } from '../../renderer/renderElement';
 import { removeBetween } from '../../renderer/removeBetween';
-import { currentInstance, SetupContext } from '../../component';
+import { currentInstance, type SetupContext } from '../../component';
 import { NodeName } from '../../enums';
 // import { nextTick } from '../../scheduler';
 import { TypeNode } from '../type-node/type-node.abstract';

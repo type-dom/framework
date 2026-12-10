@@ -1,4 +1,4 @@
-import { AnyFn, remove } from '@type-dom/utils';
+import { type AnyFn, remove } from '@type-dom/utils';
 
 // import { KeepAlive } from './keep-alive.class';
 import { TypeNode } from '../../../core/abstracts/type-node/type-node.abstract';

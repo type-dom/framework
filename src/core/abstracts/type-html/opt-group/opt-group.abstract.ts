@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeOptGroup, OptGroupProps } from './opt-group.interface';
+import type { ITypeOptGroup, OptGroupProps } from './opt-group.interface';
 
 export abstract class TypeOptGroup<Props extends OptGroupProps = OptGroupProps> extends TypeHtml<Props> implements ITypeOptGroup {
   dom: HTMLOptGroupElement;

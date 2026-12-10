@@ -1,5 +1,5 @@
 import { TypeDetails } from '../../../../core/abstracts/type-html/details/details.abstract';
-import { DetailsProps } from '../../../../core/abstracts/type-html/details/details.interface';
+import type { DetailsProps } from '../../../../core/abstracts/type-html/details/details.interface';
 import type { IDetails } from './details.interface';
 
 export class Details extends TypeDetails implements IDetails {

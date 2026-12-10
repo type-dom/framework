@@ -7,11 +7,11 @@ import {
   isSet,
   isObject,
   isPlainObject,
-  AnyFn
+  type AnyFn
   // shallowEqual,
 } from '@type-dom/utils';
-import { isTypeNode } from '../core'; // error  '../core/vnode'; cannot access TypeNode before initialization
-import { MaybeRef, Ref, isRef } from './ref';
+import { isTypeNode } from '../core/vnode';
+import { type MaybeRef,type Ref, isRef } from './ref';
 import { warn } from './warning.js';
 
 // These errors were transferred from `packages/runtime-core/src/errorHandling.ts`

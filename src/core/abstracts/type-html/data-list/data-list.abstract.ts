@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeDataList, DataListProps } from './data-list.interface';
+import type { ITypeDataList, DataListProps } from './data-list.interface';
 
 export abstract class TypeDataList<Props extends DataListProps = DataListProps> extends TypeHtml<Props> implements ITypeDataList {
   dom: HTMLDataListElement;

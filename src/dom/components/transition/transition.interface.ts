@@ -1,4 +1,4 @@
-import { ITypeTransition, TypeTransitionProps } from '../../../core/abstracts/type-transition/type-transition.interface';
+import type { ITypeTransition, TypeTransitionProps } from '../../../core/abstracts/type-transition/type-transition.interface';
 
 export interface ITransition extends ITypeTransition {
   className: 'Transition' | string;

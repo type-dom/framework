@@ -1,12 +1,12 @@
 import { isString } from '@type-dom/utils';
 import { isTypeNode } from '../../../core/vnode';
+import { unref } from '../../../reactivity';
 import { TypeElement } from '../../../core/abstracts/type-element/type-element.abstract';
 import type { IAttr } from '../../../core/abstracts/type-node/type-node.interface';
 import { Parser } from '../../../parser/parser.class';
 import { transformSlot } from '../../../core/transforms/transformSlot';
 import { addAttrObj } from '../../modules/attribute';
-import { IXElement, XElementProps } from './x-element.interface';
-import { unref } from '../../../reactivity';
+import type { IXElement, XElementProps } from './x-element.interface';
 
 /**
  * XElement是一个通用元素基础组件，是其它类组件的子节点,Html/Svg

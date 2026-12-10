@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeArticle, ArticleProps } from './article.interface';
+import type { ITypeArticle, ArticleProps } from './article.interface';
 
 export abstract class TypeArticle<Props extends ArticleProps = ArticleProps> extends TypeHtml<Props> implements ITypeArticle {
   dom: HTMLElement;

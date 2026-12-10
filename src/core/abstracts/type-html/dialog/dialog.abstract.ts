@@ -1,5 +1,5 @@
 import { TypeHtml } from '../type-html.abstract';
-import { ITypeDialog, DialogProps } from './dialog.interface';
+import type { ITypeDialog, DialogProps } from './dialog.interface';
 
 export abstract class TypeDialog<Props extends DialogProps = DialogProps> extends TypeHtml<Props> implements ITypeDialog {
   dom: HTMLDialogElement;

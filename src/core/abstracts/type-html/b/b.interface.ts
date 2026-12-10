@@ -1,5 +1,5 @@
 import type { ITypeHtml, HtmlProps } from '../type-html.interface';
-import { IntrinsicElementAttributes } from '../../../../dom/modules/attribute';
+import type { IntrinsicElementAttributes } from '../../../../dom/modules/attribute';
 
 export interface ITypeB extends ITypeHtml {
   props: BProps;

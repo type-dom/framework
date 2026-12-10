@@ -1,7 +1,7 @@
-import { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
+import type { SvgProps } from '../../../../core/abstracts/type-svg/type-svg.interface';
 import { TypeSvg } from '../../../../core/abstracts/type-svg/type-svg.abstract';
-import { addAttrProp, addAttrObj, SVGAttributes } from '../../../modules/attribute';
-import { ISvgPath } from './path.interface';
+import { addAttrProp, addAttrObj, type SVGAttributes } from '../../../modules/attribute';
+import { type ISvgPath } from './path.interface';
 
 export class SvgPath extends TypeSvg implements ISvgPath {
   dom: SVGPathElement;

@@ -5,8 +5,8 @@ import type {
   TrustedTypePolicy,
   TrustedTypesWindow,
 } from 'trusted-types/lib'
-import { warn } from '../core';
-import { RendererElement } from '../core/renderer/renderer';
+import { warn } from '../core/warning';
+import { type RendererElement } from '../core/renderer/renderer';
 
 // import { warn } from "src/utils/debug"
 

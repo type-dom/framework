@@ -1,3 +1,4 @@
+// debug removed
 // import {
 //   EMPTY_OBJ,
 //   type OverloadParameters,
@@ -36,7 +37,7 @@ import {
   isFunction,
 } from '@type-dom/utils';
 import { hasOwn, hyphenate, isOn } from '@type-dom/utils';
-import { AppContext } from '../dom/components/app/app.interface';
+import { type AppContext } from '../dom/components/app/app.interface';
 // import {
 //   // type ComponentInternalInstance,
 //   // type ComponentOptions,

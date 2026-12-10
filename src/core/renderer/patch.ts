@@ -5,7 +5,7 @@ import { TeleportEndKey } from '../../dom/components/teleport/teleport.util';
 import { TypeNode } from '../abstracts/type-node/type-node.abstract';
 // import { popWarningContext, pushWarningContext, warn } from '../warning';
 import { isSameVNodeType } from '../vnode';
-import { ElementNamespace, RendererElement, RendererNode } from './renderer';
+import type { ElementNamespace, RendererElement, RendererNode } from './renderer';
 import { unmount } from './unmount';
 // import { shouldUpdateComponent } from '../componentRenderUtils';
 // import { queuePostRenderEffect } from './queuePostRenderEffect';

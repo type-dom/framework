@@ -1,8 +1,8 @@
+import { type AnyFn } from '@type-dom/utils';
 // import type { ComponentInternalInstance } from './component'
 import { TypeNode } from './abstracts/type-node/type-node.abstract';
 // import { devtoolsComponentUpdated } from './devtools'
 import { setBlockTracking } from './vnode'
-import { AnyFn } from '@type-dom/utils';
 
 /**
  * mark the current rendering instance for asset resolution (e.g.
